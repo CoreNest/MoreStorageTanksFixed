@@ -11,10 +11,8 @@ local copy_prototype = require('__flib__.data-util').copy_prototype
 
 local base_tank = data.raw["storage-tank"]["storage-tank"]
 base_tank.fast_replaceable_group = base_tank.fast_replaceable_group or "storage-tank"
-base_tank.next_upgrade = "medium_storage-tank"
 
 local medium_tank = copy_prototype(base_tank, "medium_storage-tank")
-medium_tank.next_upgrade = nil
 medium_tank.max_health = 1000
 medium_tank.corpse = "medium_storage-tank-remnants"
 medium_tank.fluid_box =

@@ -12,6 +12,7 @@ require("prototypes.entity.huge_storage-tank-entity")
 require("prototypes.entity.enormous_storage-tank-entity")
 require("prototypes.entity.gigantic_storage-tank-entity")
 require("prototypes.entity.remnants-entity")
+require("prototypes.entity.upgrade-chain")
 
 
 require("prototypes.items.medium_storage-tank-items")
